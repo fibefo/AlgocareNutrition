@@ -71,10 +71,8 @@
   }
   .wrap{max-width:980px;margin:0 auto;padding:0 28px 120px;}
   .banner.first{margin-top:48px;}
-
   /* anchor landing offset so headings aren't flush to the top edge */
   .banner, .prod{scroll-margin-top:24px;}
-
   /* ---------- GPT button ---------- */
   .gpt-btn{
     display:flex;align-items:center;gap:16px;
@@ -113,7 +111,6 @@
     transition:transform .15s ease;
   }
   .gpt-btn:hover .gpt-arrow{transform:translateX(4px);opacity:1;}
-
   /* ---------- Table of contents ---------- */
   .toc{
     margin:20px 0 8px;
@@ -176,7 +173,6 @@
   }
   .toc-sections a:hover{background:var(--green-tint);color:var(--accent-ink);}
   .toc-prods a:hover{background:var(--amber-tint);color:var(--amber);}
-
   /* ---------- Masthead ---------- */
   .masthead{
     padding:64px 0 40px;
@@ -213,7 +209,6 @@
     letter-spacing:0.02em;
   }
   .crumbs span{color:var(--green);}
-
   /* ---------- Section banner (orange highlight in source) ---------- */
   .banner{
     margin:72px 0 28px;
@@ -238,7 +233,6 @@
     letter-spacing:-0.025em;
     color:var(--ink);
   }
-
   /* ---------- Product heading ---------- */
   .prod{
     margin:54px 0 18px;
@@ -267,20 +261,17 @@
     letter-spacing:-0.025em;
     color:var(--accent-ink);
   }
-
   h4{
     margin:32px 0 13px;
     font-size:18px;
     font-weight:700;
     letter-spacing:-0.02em;
   }
-
   /* ---------- Body text ---------- */
   p{margin:0 0 14px;}
   a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--green-tint);word-break:break-all;}
   a:hover{border-bottom-color:var(--green);}
   strong{font-weight:700;}
-
   ul{margin:6px 0 16px;padding-left:0;list-style:none;}
   ul li{
     position:relative;
@@ -297,7 +288,6 @@
   ul ul li{padding-left:16px;}
   ul ul{margin:3px 0 6px;}
   ul ul ul li::before{background:var(--line);border:none;}
-
   /* claim chips (the back-tick code blocks in source = functional claims) */
   .claim{
     display:block;
@@ -334,7 +324,6 @@
     margin:9px 0;
     font-size:15px;
   }
-
   /* ---------- Tables ---------- */
   .tscroll{
     overflow-x:auto;
@@ -373,12 +362,9 @@
   td .sub-row{color:var(--ink-faint);}
   .num-table td{font-variant-numeric:tabular-nums;}
   .mono{font-family:var(--mono);}
-
   /* small two-col tables */
   .mini{min-width:0;}
-
   hr.soft{border:none;border-top:1px dashed var(--line);margin:30px 0;}
-
   .foot{
     margin-top:90px;
     padding-top:24px;
@@ -389,7 +375,6 @@
     color:var(--ink-faint);
     display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
   }
-
   @media (max-width:640px){
     .wrap{padding:0 16px 70px;}
     body{font-size:17px;line-height:1.75;}
@@ -421,7 +406,6 @@
 </head>
 <body>
 <div class="wrap">
-
   <!-- ============== CTA 버튼 ============== -->
   <a class="gpt-btn" href="https://chatgpt.com/g/g-6a27936b820481919afc70deea80b230-algocare-nutrition-evaluator" target="_blank" rel="noopener">
     <span class="gpt-ico" aria-hidden="true">
@@ -437,7 +421,6 @@
       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </span>
   </a>
-
   <!-- ============== 목차 ============== -->
   <nav class="toc" aria-label="목차">
     <p class="toc-title">목차<span>Contents</span></p>
@@ -462,49 +445,39 @@
       <li><a href="#p14"><span class="n">14</span>멜라토닌</a></li>
     </ol>
   </nav>
-
   <!-- ============== 설계 철학 ============== -->
   <section class="banner first" id="sec-2">
     <span class="k">Section 01</span>
     <h2>알고케어 뉴트리션 설계 철학 [14종 보틀 공통]</h2>
   </section>
-
   <p>알고케어 뉴트리션은 단순히 성분과 함량만을 고려하여, 설계하지 않으며, 개인 맞춤 영양 설계, 성분별 미니정제 구조, 기능성 원료 중심 배합, 제품별 코팅 기술, 제조 품질관리 체계, 유통기한 동안의 표시 함량 유지까지 함께 고려하여 설계합니다.</p>
   <p>제품별 기능성 원료와 함량은 각 제품의 목적에 맞게 설계되며, 공통적으로 원료의 특성, 제형 안정성, 섭취 경험, 디스펜서 시스템과의 적합성을 함께 고려합니다.</p>
-
   <h4>1. 미니정제 설계로, 개별화된 맞춤 최적화에 용이</h4>
   <p>알고케어 뉴트리션은 개인별 영양 설계에 맞춰 여러 종류의 뉴트리션 보틀을 조합할 수 있도록, 각 제품을 미니정제 형태로 설계했습니다.</p>
   <p>미니정제 구조는 개인별 건강 상태나 섭취 목적에 따라 필요한 성분을 늘리고, 줄이거나 제외하는 방식의 맞춤형 영양 설계에 적합합니다. 또한 여러 뉴트리션 보틀을 조합하는 알고케어 디스펜서 시스템과도 잘 맞는 제형 구조입니다.</p>
   <p>미니정제 설계는 흡수율이나 효능이 더 높다는 의미가 아니라, 성분별 설계와 개인 맞춤 조합을 가능하게 하는 제형으로서의 의미가 큽니다.</p>
-
   <h4>2. 저부형제 설계</h4>
   <p>부형제는 정제를 제조하기 위해 필요한 원료입니다. 알고케어는 정제의 제조 안정성과 품질을 유지하는 범위 안에서 부형제 사용을 최소화하고, 기능성 원료 중심으로 제품을 설계하였습니다.</p>
   <p>제품별 원료 특성, 정제 크기, 제조 공정, 안정성 조건에 따라 부형제 사용량은 달라질 수 있습니다. 따라서 알고케어 뉴트리션의 저부형제 설계는 부형제를 사용하지 않는다는 의미가 아니라, 제품 설계가 가능한 범위 안에서 기능성 원료 비중을 높이고 불필요한 부형제 사용을 줄이는 것을 지향합니다.</p>
   <p>이 방식은 정제의 성형성, 붕해성, 보관 안정성 등 제조 품질을 함께 고려하면서, 기능성 원료 중심의 포뮬러를 구현하는 것에 적합합니다.</p>
   <p>부형제 자체가 나쁘다는 의미는 아니며, 알고케어의 저부형제 설계는 기능성 원료 비중과 제조 안정성을 함께 고려한 품질 설계 개념입니다.</p>
-
   <h4>2. 알고케어의 코팅 기술 및 적용 제품</h4>
   <p>알고케어의 코팅 기술은 제품별 특성에 따라 적용 목적이 다릅니다. 코팅은 단순 외관 처리가 아니라, 원료 특성, 붕해 위치, 섭취 경험, 제형 안정성 등을 고려한 제품별 제형 설계 요소로 적용됩니다.</p>
   <p>모든 코팅 기술이 흡수율 증가나 효과 강화를 의미하는 것은 아니며, 각 제품의 목적에 따라 장 환경 방출, 위산 영향 고려, 섭취 중 불편감 감소, 정제 붕해 특성 조절 등의 목적으로 사용됩니다.</p>
-
   <h4>3-1. 프로바이오틱스 장용코팅</h4>
   <p>알고케어 프로바이오틱스에는 장용코팅 기술이 적용되어 있습니다. 장용코팅은 위에서 바로 붕해되지 않고 장 환경에서 방출되도록 설계된 제형 기술입니다.</p>
   <p>프로바이오틱스는 위산과 담즙 등 소화 환경의 영향을 받을 수 있기 때문에, 장용코팅은 위산 영향을 고려하여 장까지 도달할 수 있도록 설계한 제형 요소입니다.</p>
-
   <h4>3-2. 오메가3 장용코팅</h4>
   <p>알고케어 오메가3에는 장용코팅 기술이 적용되어 있습니다. 일반적인 오메가3 제품은 섭취 후 위에서 붕해되면서 비린 향이 올라오거나 트림 시 불편함을 느끼는 경우가 있습니다.</p>
   <p>오메가3 장용코팅은 이러한 섭취 경험을 고려하여 위에서 바로 붕해되지 않고 장 환경에서 방출되어, 비린 향이나 트림으로 인한 불편감을 줄이는 방향으로 설계 되었습니다.</p>
-
   <h4>3-3. 멀티미네랄비타민 탭쉴드 코팅</h4>
   <p>알고케어 멀티미네랄비타민에는 코피텍의 탭쉴드(TabShield) 코팅 기술이 적용되어 있습니다.</p>
   <p>탭쉴드는 단순한 외관 코팅이 아니라, 코팅 조성물과 공정 기술을 적용해 정제의 제품 특성과 붕해 특성을 고려한 코팅 시스템입니다.</p>
   <p>멀티미네랄비타민은 다양한 비타민과 미네랄이 함께 포함되는 제품이므로, 정제의 안정성, 붕해 특성, 섭취 경험을 함께 고려한 제형 설계가 중요합니다. 이에 알고케어 멀티미네랄비타민은 제품 특성에 맞는 정제 품질과 섭취 경험을 고려해 탭쉴드 코팅을 적용했습니다.</p>
-
   <h4>4. 제조 품질 및 제조사</h4>
   <p>알고케어 제품은 서흥 그룹의 건강기능식품 전문 생산시설에서 제조됩니다. 제품 제형에 따라 서흥 또는 서흥헬스케어의 전담 생산시설에서 생산되며, 각 제형에 적합한 생산 환경과 품질관리 체계를 기반으로 제조됩니다.</p>
   <p>서흥 그룹은 국내 건강기능식품 OEM·ODM 분야를 대표하는 제조사 중 하나로, 정제, 경질캡슐, 연질캡슐 등 다양한 제형의 생산 경험을 보유하고 있습니다. 알고케어는 제품별 제형 특성과 생산 적합성을 고려해 제조 시설을 적용합니다.</p>
   <p>제조 과정은 건강기능식품 GMP를 비롯한 품질관리 체계를 기반으로 운영되며, 생산시설 및 제품 특성에 따라 HACCP, FSSC 22000, FDA 관련 품질 시스템, Halal, Kosher 등 다양한 품질·식품안전 관리 체계가 적용 됩니다.</p>
-
   <h4>5. 유통기한 동안 표시함량 유지를 고려한 안전적용률 적용</h4>
   <p>안전적용률은 기능성 성분이 제조, 보관 및 유통 과정에서 자연적으로 변화할 수 있는 점을 고려하여, 유통기한 동안 표시함량이 유지될 수 있도록 반영하는 품질 설계 기준입니다.</p>
   <p>건강기능식품의 기능성 성분은 원료 특성, 제조 공정, 보관 환경, 유통기한에 따라 함량 변화가 발생할 수 있습니다. 알고케어는 이러한 변화를 고려해 성분별 안정성을 검토하고, 표시함량이 유통기한 동안 유지될 수 있도록 안전적용률을 제품 설계에 반영합니다.</p>
@@ -520,13 +493,11 @@
   <p>예를 들어 안전적용률 70%는 약 30% 수준의 감소 가능성을 고려하여 설계했다는 의미입니다. 이는 효능을 높이기 위해 성분을 더 많이 넣었다는 뜻이 아니라, 제조 및 유통 과정에서 발생할 수 있는 자연적인 함량 변화를 고려해 유통기한 동안 표시함량이 유지될 수 있도록 반영한 품질관리 개념입니다.</p>
   <p>안전적용률은 효능을 높이기 위한 개념이 아니며, 고함량 또는 과량 투입을 의미하지 않습니다. 또한 안전적용률이 높을수록 더 좋은 제품이거나, 안전적용률이 낮을수록 품질이 낮은 제품이라는 의미도 아닙니다. 성분마다 안정성이 다르기 때문에, 제품별 원료 특성에 따라 적절한 수준의 안전적용률이 설정됩니다.</p>
   <p>알고케어는 단순히 제조 시점의 함량만 맞추는 것이 아니라, 유통기한 동안 표시함량이 유지될 수 있도록 성분별 안전적용률을 설계에 반영했습니다. 제조·보관·유통 과정에서 각 성분은 안정성에 따라 함량 변화가 발생할 수 있기 때문에, 알고케어는 각 성분의 특성과 예상되는 함량 변화를 고려해 제품별 안전적용률을 설정했습니다. 이러한 설계는 고함량이나 효능 강화를 위한 설계가 아니라, 소비자가 섭취하는 시점까지 표시 기준을 안정적으로 유지하기 위한 품질관리 중심의 설계입니다.</p>
-
   <!-- ============== 14종 상세 ============== -->
   <section class="banner" id="sec-3">
     <span class="k">Section 02</span>
     <h2>알고케어 뉴트리션 14종 보틀 상세</h2>
   </section>
-
   <!-- 1 멀티비타민미네랄 -->
   <div class="prod" id="p1"><span class="num">01</span><h3>알고케어 뉴트리션 멀티비타민미네랄</h3></div>
   <span class="tag">건강기능식품 _ [영양소] 제품</span>
@@ -579,37 +550,36 @@
   </ul>
   <div class="tscroll"><table class="num-table">
     <thead><tr>
-      <th>주원료 (73.79 %)<br>ㄴ 부원료 (26.21 %)</th><th>기능성 명칭</th><th>원료명</th><th>제조사</th><th>제조국(원산지)</th><th>1알당 함량</th><th>1일 섭취량 당 함량<br>120 mg/정 * 6정</th><th>1일 최대섭취량 당 함량<br>120 mg/정 * 15정</th><th>1일 영양성분 기준치 (%)</th><th>% 기준치</th><th>안전적용률</th>
+      <th>주원료 (73.79 %)<br>ㄴ 부원료 (26.21 %)</th><th>기능성 명칭</th><th>원료명</th><th>제조사</th><th>제조국(원산지)</th><th>1알당 함량</th><th>1일 섭취량 당 함량<br>120 mg/정 * 6정</th><th>1일 최대섭취량 당 함량<br>120 mg/정 * 15정</th><th>1일 영양성분 기준치 (%)</th><th>% 기준치</th>
     </tr></thead>
     <tbody>
-      <tr><td>주원료</td><td>중성 비타민C</td><td>L-아스코브산칼슘 (비타민C 82%)</td><td>DSM NUTRITIONAL PRODUCTS GMBH</td><td>미국</td><td>33.3mg</td><td>200 mg</td><td>500mg</td><td>100 mg</td><td>200 %</td><td>84.91%</td></tr>
-      <tr><td>주원료</td><td>판토텐산</td><td>판토텐산칼슘 (판토텐산 92%)</td><td>DSM NUTRITIONAL PRODUCTS GMBH</td><td>영국</td><td>3.33 mg</td><td>20 mg</td><td>50mg</td><td>5 mg</td><td>400 %</td><td>70.06%</td></tr>
-      <tr><td>주원료</td><td>나이아신</td><td>니코틴산아미드 (나이아신 99%)</td><td>JUBILANT INGREVIA LIMITED</td><td>인도</td><td>3.75 mg NE</td><td>22.5 mg NE</td><td>56.3mg NE</td><td>15 mg NE</td><td>150 %</td><td>74.98%</td></tr>
-      <tr><td>주원료</td><td>비타민E</td><td>비타민E혼합제제 (비타민E 22.7%)</td><td>DSM NUTRITIONAL PRODUCTS GMBH</td><td>프랑스</td><td>0.73 mg a-TE</td><td>4.4 mg α-TE</td><td>11.0mg a-TE</td><td>11 mg α-TE</td><td>40 %</td><td>74.79%</td></tr>
-      <tr><td>주원료</td><td>철</td><td>푸마르산제일철 (철 33%)</td><td>NOVOTECH NUTRACEUTICALS, INC.</td><td>미국</td><td>1.00 mg</td><td>6 mg</td><td>15.0mg</td><td>12 mg</td><td>50 %</td><td>75.01%</td></tr>
-      <tr><td>주원료</td><td>비타민B1</td><td>비타민B1질산염 (비타민B1 81%)</td><td>DSM NUTRITIONAL PRODUCTS GMBH</td><td>독일</td><td>2.00 mg</td><td>12 mg</td><td>30.0mg</td><td>1.2 mg</td><td>1000 %</td><td>69.99%</td></tr>
-      <tr><td>주원료</td><td>크롬</td><td>건조효모 (크롬 0.2%)</td><td>SALUTAGUSE PARMITEHAS AS</td><td>에스토니아</td><td>4.00 μg</td><td>24 μg</td><td>60.0μg</td><td>30 μg</td><td>80 %</td><td>90.05%</td></tr>
-      <tr><td>주원료</td><td>아연</td><td></td><td></td><td></td><td>1.42 mg</td><td>8.5 mg (7 mg + 1.5mg)</td><td>21.3mg</td><td>8.5 mg</td><td>100 %</td><td>84.69%</td></tr>
-      <tr class="sub-row"><td>ㄴ 세부 주원료 .1</td><td>ㄴ 산화아연</td><td>산화아연 (아연 80%)</td><td>EVERZINC NEDERLAND B.V.</td><td>네덜란드</td><td></td><td>ㄴ 7 mg</td><td></td><td>8.5 mg</td><td>ㄴ 82.4 %</td><td></td></tr>
-      <tr class="sub-row"><td>ㄴ세부 주원료 .2</td><td>ㄴ 글루콘산아연</td><td>글루콘산아연(아연 14%)</td><td>JOST CHEMICAL CO</td><td>미국</td><td></td><td>ㄴ 1.5 mg</td><td></td><td>8.5 mg</td><td>ㄴ 17.6 %</td><td></td></tr>
-      <tr><td>주원료</td><td>몰리브덴</td><td>건조효모 (몰리브덴 0.2%)</td><td>SALUTAGUSE PARMITEHAS AS</td><td>에스토니아</td><td>3.33 μg</td><td>20 μg</td><td>50.0μg</td><td>25 μg</td><td>80 %</td><td>90.02%</td></tr>
-      <tr><td>주원료</td><td>망간</td><td>황산망간 (망간 36%)</td><td>JOST CHEMICAL CO</td><td>미국</td><td>0.40 mg</td><td>2.4 mg</td><td>6.0mg</td><td>3 mg</td><td>80 %</td><td>70.04%</td></tr>
-      <tr><td>주원료</td><td>비오틴</td><td>비오틴혼합제제 (비오틴 1%)</td><td>빅솔</td><td>국내제조(프랑스)</td><td>7.50 μg</td><td>45 μg</td><td>112.5μg</td><td>30 μg</td><td>150 %</td><td>60.04%</td></tr>
-      <tr><td>주원료</td><td>비타민B2</td><td>비타민B2 (Riboflavin)</td><td>DSM NUTRITIONAL PRODUCTS GMBH</td><td>독일</td><td>0.70 mg</td><td>4.2 mg</td><td>10.5mg</td><td>1.4 mg</td><td>300 %</td><td>60.02%</td></tr>
-      <tr><td>주원료</td><td>구리</td><td>글루콘산동 (구리 14%)</td><td>JOST CHEMICAL CO</td><td>미국</td><td>0.107 mg</td><td>0.64 mg</td><td>1.6mg</td><td>0.8 mg</td><td>80 %</td><td>70.01%</td></tr>
-      <tr><td>주원료</td><td>셀렌</td><td>아셀렌산나트륨혼합제제 (셀렌 1%)</td><td>Nutrisol LLC</td><td>미국</td><td>7.33 μg</td><td>44 μg</td><td>110.0μg</td><td>55 μg</td><td>80 %</td><td>90.01%</td></tr>
-      <tr><td>주원료</td><td>비타민D3</td><td>비타민D3혼합제제 (비타민D 0.25%)</td><td>DSM NUTRITIONAL PRODUCTS AG, BRANCH SITESISSELN</td><td>스위스</td><td>2 μg (80.00 IU)</td><td>6 μg (240IU)</td><td>10 μg (600.0IU)</td><td>10 μg</td><td>60 %</td><td>60.07%</td></tr>
-      <tr><td>주원료</td><td>비타민B12</td><td>비타민B12혼합분말 (비타민B12 1%)</td><td>빅솔</td><td>국내제조(프랑스)</td><td>4.00 μg</td><td>24 μg</td><td>60.0μg</td><td>2.4 μg</td><td>1000 %</td><td>60.07%</td></tr>
-      <tr><td>주원료</td><td>비타민A</td><td>비타민A혼합제제 (비타민A 10.5%)</td><td>DSM NUTRITIONAL PRODUCTS AG, BRANCH SITESISSELN</td><td>스위스</td><td>46.67 μg RE</td><td>280 μg RAE</td><td>700.0μg RE</td><td>700 μg RAE</td><td>40 %</td><td>67.10%</td></tr>
-      <tr><td>주원료</td><td>비타민B6</td><td>비타민B6염산염 (비타민B6 82%)</td><td>DSM NUTRITIONAL PRODUCTS GMBH</td><td>독일</td><td>0.38 mg</td><td>2.25 mg</td><td>5.6mg</td><td>1.5 mg</td><td>150 %</td><td>70.06%</td></tr>
-      <tr><td>주원료</td><td>비타민K (K1 + K2)</td><td></td><td></td><td></td><td>4.67 μg</td><td>28 μg (14 μg+ 14μg)</td><td>70.1μg</td><td>70 μg</td><td>40 %</td><td>60.03%</td></tr>
-      <tr class="sub-row"><td>ㄴ 세부 주원료. 1</td><td>ㄴ 비타민K1</td><td>비타민K1혼합제제 (비타민K 5%)</td><td>DSM NUTRITIONAL PRODUCTS LTD</td><td>스위스</td><td>2.33 μg</td><td>ㄴ 14 μg</td><td>35.0μg</td><td></td><td></td><td></td></tr>
-      <tr class="sub-row"><td>ㄴ 세부 주원료. 2</td><td>ㄴ 비타민K2(Mena Q7)</td><td>바실러스나토균농축분말 MenaQ7 (비타민K2 0.2%이상)</td><td>GNOSIS S.P.A</td><td>이탈리아</td><td>2.34 μg</td><td>ㄴ 14 μg</td><td>35.1μg</td><td></td><td></td><td></td></tr>
-      <tr><td>주원료</td><td>엽산</td><td>엽산</td><td>DSM NUTRITIONAL PRODUCTS AG, BRANCH SITESISSELN</td><td>스위스</td><td>66.67 μg DFE</td><td>400 μg</td><td>1000.0μg DFE</td><td>400 μg</td><td>100 %</td><td>67.11%</td></tr>
-      <tr><td>주원료</td><td>요오드</td><td>요오드칼륨 (요오드 76%)</td><td>IodiTech INC.</td><td>미국</td><td>15.00 μg</td><td>90 μg</td><td>225.0μg</td><td>150 μg</td><td>60 %</td><td>69.99</td></tr>
+      <tr><td>주원료</td><td>중성 비타민C</td><td>L-아스코브산칼슘 (비타민C 82%)</td><td>DSM NUTRITIONAL PRODUCTS GMBH</td><td>미국</td><td>33.3mg</td><td>200 mg</td><td>500mg</td><td>100 mg</td><td>200 %</td></tr>
+      <tr><td>주원료</td><td>판토텐산</td><td>판토텐산칼슘 (판토텐산 92%)</td><td>DSM NUTRITIONAL PRODUCTS GMBH</td><td>영국</td><td>3.33 mg</td><td>20 mg</td><td>50mg</td><td>5 mg</td><td>400 %</td></tr>
+      <tr><td>주원료</td><td>나이아신</td><td>니코틴산아미드 (나이아신 99%)</td><td>JUBILANT INGREVIA LIMITED</td><td>인도</td><td>3.75 mg NE</td><td>22.5 mg NE</td><td>56.3mg NE</td><td>15 mg NE</td><td>150 %</td></tr>
+      <tr><td>주원료</td><td>비타민E</td><td>비타민E혼합제제 (비타민E 22.7%)</td><td>DSM NUTRITIONAL PRODUCTS GMBH</td><td>프랑스</td><td>0.73 mg a-TE</td><td>4.4 mg α-TE</td><td>11.0mg a-TE</td><td>11 mg α-TE</td><td>40 %</td></tr>
+      <tr><td>주원료</td><td>철</td><td>푸마르산제일철 (철 33%)</td><td>NOVOTECH NUTRACEUTICALS, INC.</td><td>미국</td><td>1.00 mg</td><td>6 mg</td><td>15.0mg</td><td>12 mg</td><td>50 %</td></tr>
+      <tr><td>주원료</td><td>비타민B1</td><td>비타민B1질산염 (비타민B1 81%)</td><td>DSM NUTRITIONAL PRODUCTS GMBH</td><td>독일</td><td>2.00 mg</td><td>12 mg</td><td>30.0mg</td><td>1.2 mg</td><td>1000 %</td></tr>
+      <tr><td>주원료</td><td>크롬</td><td>건조효모 (크롬 0.2%)</td><td>SALUTAGUSE PARMITEHAS AS</td><td>에스토니아</td><td>4.00 μg</td><td>24 μg</td><td>60.0μg</td><td>30 μg</td><td>80 %</td></tr>
+      <tr><td>주원료</td><td>아연</td><td></td><td></td><td></td><td>1.42 mg</td><td>8.5 mg (7 mg + 1.5mg)</td><td>21.3mg</td><td>8.5 mg</td><td>100 %</td></tr>
+      <tr class="sub-row"><td>ㄴ 세부 주원료 .1</td><td>ㄴ 산화아연</td><td>산화아연 (아연 80%)</td><td>EVERZINC NEDERLAND B.V.</td><td>네덜란드</td><td></td><td>ㄴ 7 mg</td><td></td><td>8.5 mg</td><td>ㄴ 82.4 %</td></tr>
+      <tr class="sub-row"><td>ㄴ세부 주원료 .2</td><td>ㄴ 글루콘산아연</td><td>글루콘산아연(아연 14%)</td><td>JOST CHEMICAL CO</td><td>미국</td><td></td><td>ㄴ 1.5 mg</td><td></td><td>8.5 mg</td><td>ㄴ 17.6 %</td></tr>
+      <tr><td>주원료</td><td>몰리브덴</td><td>건조효모 (몰리브덴 0.2%)</td><td>SALUTAGUSE PARMITEHAS AS</td><td>에스토니아</td><td>3.33 μg</td><td>20 μg</td><td>50.0μg</td><td>25 μg</td><td>80 %</td></tr>
+      <tr><td>주원료</td><td>망간</td><td>황산망간 (망간 36%)</td><td>JOST CHEMICAL CO</td><td>미국</td><td>0.40 mg</td><td>2.4 mg</td><td>6.0mg</td><td>3 mg</td><td>80 %</td></tr>
+      <tr><td>주원료</td><td>비오틴</td><td>비오틴혼합제제 (비오틴 1%)</td><td>빅솔</td><td>국내제조(프랑스)</td><td>7.50 μg</td><td>45 μg</td><td>112.5μg</td><td>30 μg</td><td>150 %</td></tr>
+      <tr><td>주원료</td><td>비타민B2</td><td>비타민B2 (Riboflavin)</td><td>DSM NUTRITIONAL PRODUCTS GMBH</td><td>독일</td><td>0.70 mg</td><td>4.2 mg</td><td>10.5mg</td><td>1.4 mg</td><td>300 %</td></tr>
+      <tr><td>주원료</td><td>구리</td><td>글루콘산동 (구리 14%)</td><td>JOST CHEMICAL CO</td><td>미국</td><td>0.107 mg</td><td>0.64 mg</td><td>1.6mg</td><td>0.8 mg</td><td>80 %</td></tr>
+      <tr><td>주원료</td><td>셀렌</td><td>아셀렌산나트륨혼합제제 (셀렌 1%)</td><td>Nutrisol LLC</td><td>미국</td><td>7.33 μg</td><td>44 μg</td><td>110.0μg</td><td>55 μg</td><td>80 %</td></tr>
+      <tr><td>주원료</td><td>비타민D3</td><td>비타민D3혼합제제 (비타민D 0.25%)</td><td>DSM NUTRITIONAL PRODUCTS AG, BRANCH SITESISSELN</td><td>스위스</td><td>2 μg (80.00 IU)</td><td>6 μg (240IU)</td><td>10 μg (600.0IU)</td><td>10 μg</td><td>60 %</td></tr>
+      <tr><td>주원료</td><td>비타민B12</td><td>비타민B12혼합분말 (비타민B12 1%)</td><td>빅솔</td><td>국내제조(프랑스)</td><td>4.00 μg</td><td>24 μg</td><td>60.0μg</td><td>2.4 μg</td><td>1000 %</td></tr>
+      <tr><td>주원료</td><td>비타민A</td><td>비타민A혼합제제 (비타민A 10.5%)</td><td>DSM NUTRITIONAL PRODUCTS AG, BRANCH SITESISSELN</td><td>스위스</td><td>46.67 μg RE</td><td>280 μg RAE</td><td>700.0μg RE</td><td>700 μg RAE</td><td>40 %</td></tr>
+      <tr><td>주원료</td><td>비타민B6</td><td>비타민B6염산염 (비타민B6 82%)</td><td>DSM NUTRITIONAL PRODUCTS GMBH</td><td>독일</td><td>0.38 mg</td><td>2.25 mg</td><td>5.6mg</td><td>1.5 mg</td><td>150 %</td></tr>
+      <tr><td>주원료</td><td>비타민K (K1 + K2)</td><td></td><td></td><td></td><td>4.67 μg</td><td>28 μg (14 μg+ 14μg)</td><td>70.1μg</td><td>70 μg</td><td>40 %</td></tr>
+      <tr class="sub-row"><td>ㄴ 세부 주원료. 1</td><td>ㄴ 비타민K1</td><td>비타민K1혼합제제 (비타민K 5%)</td><td>DSM NUTRITIONAL PRODUCTS LTD</td><td>스위스</td><td>2.33 μg</td><td>ㄴ 14 μg</td><td>35.0μg</td><td></td><td></td></tr>
+      <tr class="sub-row"><td>ㄴ 세부 주원료. 2</td><td>ㄴ 비타민K2(Mena Q7)</td><td>바실러스나토균농축분말 MenaQ7 (비타민K2 0.2%이상)</td><td>GNOSIS S.P.A</td><td>이탈리아</td><td>2.34 μg</td><td>ㄴ 14 μg</td><td>35.1μg</td><td></td><td></td></tr>
+      <tr><td>주원료</td><td>엽산</td><td>엽산</td><td>DSM NUTRITIONAL PRODUCTS AG, BRANCH SITESISSELN</td><td>스위스</td><td>66.67 μg DFE</td><td>400 μg</td><td>1000.0μg DFE</td><td>400 μg</td><td>100 %</td></tr>
+      <tr><td>주원료</td><td>요오드</td><td>요오드칼륨 (요오드 76%)</td><td>IodiTech INC.</td><td>미국</td><td>15.00 μg</td><td>90 μg</td><td>225.0μg</td><td>150 μg</td><td>60 %</td></tr>
     </tbody>
   </table></div>
-
   <!-- 2 오메가3 -->
   <div class="prod" id="p2"><span class="num">02</span><h3>알고케어 뉴트리션 장용성 초임계 rTG 오메가3</h3></div>
   <span class="tag">건강기능식품 _ [고시형] 제품</span>
@@ -643,7 +613,6 @@
       <tr class="sub-row"><td>ㄴ 세부 주원료. 2</td><td>DHA</td><td>정제어유(rTG) 오메가3</td><td>POLARIS NUTRITIONAL LIPIDS SA</td><td>프랑스</td><td>120.00 mg</td><td>360.0mg</td><td>720.0mg</td></tr>
     </tbody>
   </table></div>
-
   <!-- 3 비타민D3 -->
   <div class="prod" id="p3"><span class="num">03</span><h3>알고케어 뉴트리션 비타민D3</h3></div>
   <span class="tag">건강기능식품 _ [영양소] 제품</span>
@@ -660,13 +629,12 @@
   </ul>
   <div class="tscroll"><table class="num-table">
     <thead><tr>
-      <th>주원료 (17.5%)<br>ㄴ 부원료 (82.5%)</th><th>기능성 명칭</th><th>원료명</th><th>제조사</th><th>제조국(원산지)</th><th>1알당 함량</th><th>1일 섭취량 당 함량<br>95 mg/정 * 1정</th><th>1일 최대섭취량 당 함량<br>95 mg/정 * 5정</th><th>1일 영양성분 기준치 (%)</th><th>% 기준치</th><th>안전적용률</th>
+      <th>주원료 (17.5%)<br>ㄴ 부원료 (82.5%)</th><th>기능성 명칭</th><th>원료명</th><th>제조사</th><th>제조국(원산지)</th><th>1알당 함량</th><th>1일 섭취량 당 함량<br>95 mg/정 * 1정</th><th>1일 최대섭취량 당 함량<br>95 mg/정 * 5정</th><th>1일 영양성분 기준치 (%)</th><th>% 기준치</th>
     </tr></thead>
     <tbody>
-      <tr><td>주원료</td><td>비타민D3</td><td>비타민D3혼합제제</td><td>DSM</td><td>스위스</td><td>25 μg (1000IU)</td><td>25 μg (1000IU)</td><td>125 μg (5000IU)</td><td>10 μg (400IU)</td><td>250 %</td><td>60.15%</td></tr>
+      <tr><td>주원료</td><td>비타민D3</td><td>비타민D3혼합제제</td><td>DSM</td><td>스위스</td><td>25 μg (1000IU)</td><td>25 μg (1000IU)</td><td>125 μg (5000IU)</td><td>10 μg (400IU)</td><td>250 %</td></tr>
     </tbody>
   </table></div>
-
   <!-- 4 프로바이오틱스 -->
   <div class="prod" id="p4"><span class="num">04</span><h3>알고케어 뉴트리션 프로바이오틱스</h3></div>
   <span class="tag">건강기능식품 _ [고시형] 제품</span>
@@ -713,8 +681,8 @@
     <li>캡슐이 작아, 개별화된 맞춤 복용에 용이</li>
     <li>특허 받은 4중 코팅 Q-Shield 공법으로, 유산균으로 장 부착력과 생존력 증진
       <ul>
-        <li><a href="https://www.ildongbioscience.com/kor/company/PR_005.id">www.ildongbioscience.com</a></li>
-        <li><a href="https://www.ildongbioscience.com/kor/product/list.id">www.ildongbioscience.com</a></li>
+        <li><a href="https://www.ildongbioscience.com/kor/company/PR_005.id">[www.ildongbioscience.com](https://www.ildongbioscience.com)</a></li>
+        <li><a href="https://www.ildongbioscience.com/kor/product/list.id">[www.ildongbioscience.com](https://www.ildongbioscience.com)</a></li>
       </ul>
     </li>
     <li>위산에는 붕해되지 않고 장(pH 6.8 이상)에서만 안전하게 녹는 장용성 코팅(서흥 특허)이 된 캡슐 사용으로, 4중 코팅과 함께 위산에도 살아남는 강력한 유산균 설계</li>
@@ -747,7 +715,6 @@
       <tr><td>부원료</td><td></td><td>트레할로스</td><td>일동바이오사이언스</td><td>국내제조</td><td></td><td></td><td></td><td></td></tr>
     </tbody>
   </table></div>
-
   <!-- 5 칼슘마그네슘 -->
   <div class="prod" id="p5"><span class="num">05</span><h3>알고케어 뉴트리션 칼슘&amp;마그네슘</h3></div>
   <span class="tag">건강기능식품 _ [영양소] 제품</span>
@@ -795,17 +762,16 @@
   </ul>
   <div class="tscroll"><table class="num-table">
     <thead><tr>
-      <th>주원료 (66 %)<br>ㄴ 부원료 (34%)</th><th>기능성 명칭</th><th>원료명</th><th>제조사</th><th>제조국(원산지)</th><th>1알당 함량</th><th>1일 섭취량 당 함량<br>135 mg/정 * 14정</th><th>1일 최대섭취량 당 함량<br>135 mg/정 * 23정</th><th>1일 영양성분 기준치 (%)</th><th>% 기준치</th><th>안전적용률</th>
+      <th>주원료 (66 %)<br>ㄴ 부원료 (34%)</th><th>기능성 명칭</th><th>원료명</th><th>제조사</th><th>제조국(원산지)</th><th>1알당 함량</th><th>1일 섭취량 당 함량<br>135 mg/정 * 14정</th><th>1일 최대섭취량 당 함량<br>135 mg/정 * 23정</th><th>1일 영양성분 기준치 (%)</th><th>% 기준치</th>
     </tr></thead>
     <tbody>
-      <tr><td>주원료</td><td>칼슘</td><td>해조분말F (칼슘 32%, 마그네슘2.2%)</td><td>Microferm</td><td>영국</td><td>21.43 mg</td><td>300 mg</td><td>492.9mg</td><td>700 mg</td><td>43 %</td><td>94.59%</td></tr>
-      <tr><td>주원료</td><td>마그네슘</td><td></td><td></td><td></td><td>10.71 mg</td><td>150 mg (20.6+128+1.4)</td><td>246.4mg</td><td>315 mg</td><td>48 %</td><td>94.24%</td></tr>
-      <tr class="sub-row"><td>ㄴ 세부 주원료 .1</td><td>ㄴ 해조분말 F</td><td>해조분말F (칼슘 32%, 마그네슘2.2%)</td><td>Microferm</td><td>영국</td><td>1.47mg</td><td>20.6 mg</td><td>33.81mg</td><td>315 mg</td><td>6.5 %</td><td></td></tr>
-      <tr class="sub-row"><td>ㄴ 세부 주원료 .2</td><td>ㄴ산화마그네슘</td><td>산화마그네슘 (마그네슘60%)</td><td>CALMAGS GMBH</td><td>독일</td><td>9.14mg</td><td>128 mg</td><td>210.22mg</td><td>315 mg</td><td>40.6 %</td><td></td></tr>
-      <tr class="sub-row"><td>ㄴ 세부 주원료 .3</td><td>ㄴ스테아린산마그네슘</td><td>스테아린산마그네슘 (마그네슘 4.5%)</td><td>FACI ASIA PACIFIC</td><td>싱가포르</td><td>0.1mg</td><td>1.4 mg</td><td>2.3mg</td><td>315 mg</td><td>0.46 %</td><td></td></tr>
+      <tr><td>주원료</td><td>칼슘</td><td>해조분말F (칼슘 32%, 마그네슘2.2%)</td><td>Microferm</td><td>영국</td><td>21.43 mg</td><td>300 mg</td><td>492.9mg</td><td>700 mg</td><td>43 %</td></tr>
+      <tr><td>주원료</td><td>마그네슘</td><td></td><td></td><td></td><td>10.71 mg</td><td>150 mg (20.6+128+1.4)</td><td>246.4mg</td><td>315 mg</td><td>48 %</td></tr>
+      <tr class="sub-row"><td>ㄴ 세부 주원료 .1</td><td>ㄴ 해조분말 F</td><td>해조분말F (칼슘 32%, 마그네슘2.2%)</td><td>Microferm</td><td>영국</td><td>1.47mg</td><td>20.6 mg</td><td>33.81mg</td><td>315 mg</td><td>6.5 %</td></tr>
+      <tr class="sub-row"><td>ㄴ 세부 주원료 .2</td><td>ㄴ산화마그네슘</td><td>산화마그네슘 (마그네슘60%)</td><td>CALMAGS GMBH</td><td>독일</td><td>9.14mg</td><td>128 mg</td><td>210.22mg</td><td>315 mg</td><td>40.6 %</td></tr>
+      <tr class="sub-row"><td>ㄴ 세부 주원료 .3</td><td>ㄴ스테아린산마그네슘</td><td>스테아린산마그네슘 (마그네슘 4.5%)</td><td>FACI ASIA PACIFIC</td><td>싱가포르</td><td>0.1mg</td><td>1.4 mg</td><td>2.3mg</td><td>315 mg</td><td>0.46 %</td></tr>
     </tbody>
   </table></div>
-
   <!-- 6 코큐텐 -->
   <div class="prod" id="p6"><span class="num">06</span><h3>알고케어 뉴트리션 장용성 코큐텐</h3></div>
   <span class="tag">건강기능식품 _ [고시형] 제품</span>
@@ -839,7 +805,6 @@
       <tr><td>주원료</td><td>코엔자임Q10 (98%)</td><td>Global Merchant</td><td>인도</td><td>100 mg</td><td>100 mg</td><td>300 mg</td></tr>
     </tbody>
   </table></div>
-
   <!-- 7 루테인지아잔틴 -->
   <div class="prod" id="p7"><span class="num">07</span><h3>알고케어 뉴트리션 장용성 루테인지아잔틴</h3></div>
   <span class="tag">건강기능식품 _ [개별인정형_2024-25호 마리골드꽃추출물(지아잔틴함유)] 제품</span>
@@ -867,7 +832,6 @@
       <tr class="sub-row"><td></td><td>ㄴ 지아잔틴</td><td></td><td></td><td></td><td>ㄴ 2 mg</td><td>ㄴ 2 mg</td><td>ㄴ 4 mg</td></tr>
     </tbody>
   </table></div>
-
   <!-- 8 밀크씨슬 -->
   <div class="prod" id="p8"><span class="num">08</span><h3>알고케어 뉴트리션 밀크씨슬</h3></div>
   <span class="tag">건강기능식품 _ [고시형] 제품</span>
@@ -889,7 +853,6 @@
       <tr><td>주원료</td><td>밀크씨슬</td><td>밀크씨슬추출물분말(실리마린 60%)</td><td>INDENA</td><td>이탈리아</td><td>43.333 mg</td><td>130 mg</td><td>390 mg</td></tr>
     </tbody>
   </table></div>
-
   <!-- 9 시너지 마그네슘 -->
   <div class="prod" id="p9"><span class="num">09</span><h3>알고케어 시너지 마그네슘</h3></div>
   <span class="tag">건강기능식품 _ [영양소] 제품</span>
@@ -915,17 +878,16 @@
   </ul>
   <div class="tscroll"><table class="num-table">
     <thead><tr>
-      <th>주원료 (80.24 %)<br>ㄴ 부원료 (19.76%)</th><th>기능성 명칭</th><th>원료명</th><th>제조사</th><th>제조국(원산지)</th><th>1알당 함량</th><th>1일 섭취량 당 함량<br>(120 mg/정 * 7정)</th><th>1일 최대섭취량 당 함량<br>(120 mg/정 * 15정)</th><th>1일 영양성분 기준치 (%)</th><th>% 기준치</th><th>안전적용률</th>
+      <th>주원료 (80.24 %)<br>ㄴ 부원료 (19.76%)</th><th>기능성 명칭</th><th>원료명</th><th>제조사</th><th>제조국(원산지)</th><th>1알당 함량</th><th>1일 섭취량 당 함량<br>(120 mg/정 * 7정)</th><th>1일 최대섭취량 당 함량<br>(120 mg/정 * 15정)</th><th>1일 영양성분 기준치 (%)</th><th>% 기준치</th>
     </tr></thead>
     <tbody>
-      <tr><td><strong>주원료</strong></td><td><strong>마그네슘</strong></td><td></td><td></td><td></td><td><strong>25.71 mg</strong></td><td>180.0mg</td><td>385.7mg</td><td><strong>315 mg</strong></td><td><strong>57 %</strong></td><td>93.08%</td></tr>
-      <tr class="sub-row"><td>ㄴ 세부 주원료 .1</td><td>ㄴ아쿠아민 마그네슘</td><td>아쿠아민 마그네슘(마그네슘33%)</td><td>Superior Powders Ltd</td><td>영국</td><td>24.6mg</td><td>ㄴ 172.2 mg</td><td>369mg</td><td></td><td></td><td></td></tr>
-      <tr class="sub-row"><td>ㄴ 세부 주원료 .2</td><td>ㄴ젖산 마그네슘</td><td>젖산마그네슘 (마그네슘 10%)</td><td>NOVICHEM SP.ZO.O.</td><td>폴란드</td><td>0.67mg</td><td>ㄴ 4.7 mg</td><td>10mg</td><td></td><td></td><td></td></tr>
-      <tr class="sub-row"><td>ㄴ 세부 주원료 .3</td><td>ㄴ글루콘산 마그네슘</td><td>글루콘산마그네슘 (마그네슘 5.5%)</td><td>Novotech Nutraceuticals,Inc.</td><td>미국</td><td>0.37mg</td><td>ㄴ 2.6 mg</td><td>5.55mg</td><td></td><td></td><td></td></tr>
-      <tr class="sub-row"><td>ㄴ 세부 주원료 .4</td><td>ㄴ 스테아린산 마그네슘</td><td>스테아린산마그네슘(마그네슘 4.5%)</td><td>FACI ASIA PACIFIC</td><td>싱가포르</td><td>0.07mg</td><td>ㄴ 0.5 mg</td><td>1.05mg</td><td></td><td></td><td></td></tr>
+      <tr><td><strong>주원료</strong></td><td><strong>마그네슘</strong></td><td></td><td></td><td></td><td><strong>25.71 mg</strong></td><td>180.0mg</td><td>385.7mg</td><td><strong>315 mg</strong></td><td><strong>57 %</strong></td></tr>
+      <tr class="sub-row"><td>ㄴ 세부 주원료 .1</td><td>ㄴ아쿠아민 마그네슘</td><td>아쿠아민 마그네슘(마그네슘33%)</td><td>Superior Powders Ltd</td><td>영국</td><td>24.6mg</td><td>ㄴ 172.2 mg</td><td>369mg</td><td></td><td></td></tr>
+      <tr class="sub-row"><td>ㄴ 세부 주원료 .2</td><td>ㄴ젖산 마그네슘</td><td>젖산마그네슘 (마그네슘 10%)</td><td>NOVICHEM SP.ZO.O.</td><td>폴란드</td><td>0.67mg</td><td>ㄴ 4.7 mg</td><td>10mg</td><td></td><td></td></tr>
+      <tr class="sub-row"><td>ㄴ 세부 주원료 .3</td><td>ㄴ글루콘산 마그네슘</td><td>글루콘산마그네슘 (마그네슘 5.5%)</td><td>Novotech Nutraceuticals,Inc.</td><td>미국</td><td>0.37mg</td><td>ㄴ 2.6 mg</td><td>5.55mg</td><td></td><td></td></tr>
+      <tr class="sub-row"><td>ㄴ 세부 주원료 .4</td><td>ㄴ 스테아린산 마그네슘</td><td>스테아린산마그네슘(마그네슘 4.5%)</td><td>FACI ASIA PACIFIC</td><td>싱가포르</td><td>0.07mg</td><td>ㄴ 0.5 mg</td><td>1.05mg</td><td></td><td></td></tr>
     </tbody>
   </table></div>
-
   <!-- 10 홍경천테아닌 -->
   <div class="prod" id="p10"><span class="num">10</span><h3>알고케어 뉴트리션 홍경천&amp;테아닌</h3></div>
   <span class="tag">건강기능식품 _ [고시형] 제품</span>
@@ -954,7 +916,6 @@
       <tr><td>주원료</td><td>홍경천추출물</td><td>홍경천추출물(로사빈2.1%)</td><td>Nektium</td><td>스페인</td><td>33.33mg (로사빈으로 0.7mg)</td><td>200mg (로사빈으로 4.2 mg)</td><td>400mg (로사빈으로 8.4 mg)</td></tr>
     </tbody>
   </table></div>
-
   <!-- 11 바나바 -->
   <div class="prod" id="p11"><span class="num">11</span><h3>알고케어 뉴트리션 바나바</h3></div>
   <span class="tag">건강기능식품 _ [고시형] 제품</span>
@@ -973,14 +934,13 @@
   </ul>
   <div class="tscroll"><table class="num-table">
     <thead><tr>
-      <th>주원료 (25.25 %)<br>ㄴ 부원료 (74.75%)</th><th>기능성 명칭</th><th>원료명</th><th>제조사</th><th>제조국(원산지)</th><th>1알당 함량</th><th>1일 섭취량 당 함량 (일)<br>100 mg/ 정 * 1정</th><th>1일 최대섭취량 당 함량 (일)<br>100 mg/ 정 * 1정</th><th>안전적용률</th>
+      <th>주원료 (25.25 %)<br>ㄴ 부원료 (74.75%)</th><th>기능성 명칭</th><th>원료명</th><th>제조사</th><th>제조국(원산지)</th><th>1알당 함량</th><th>1일 섭취량 당 함량 (일)<br>100 mg/ 정 * 1정</th><th>1일 최대섭취량 당 함량 (일)<br>100 mg/ 정 * 1정</th>
     </tr></thead>
     <tbody>
-      <tr><td>주원료</td><td>크롬</td><td>식용건조효모(크롬0.2%)</td><td>LALLEMAND INC</td><td>에스토니아</td><td>30μg</td><td>30μg</td><td>30μg</td><td>80.00%</td></tr>
-      <tr><td>주원료</td><td>바나바잎추출물</td><td>바나바잎추출물(코로솔산 20%)</td><td>STAR HI</td><td>인도</td><td>(코로솔산으로) 1.3mg</td><td>(코로솔산으로) 1.3mg</td><td>(코로솔산으로) 1.3mg</td><td>100.00%</td></tr>
+      <tr><td>주원료</td><td>크롬</td><td>식용건조효모(크롬0.2%)</td><td>LALLEMAND INC</td><td>에스토니아</td><td>30μg</td><td>30μg</td><td>30μg</td></tr>
+      <tr><td>주원료</td><td>바나바잎추출물</td><td>바나바잎추출물(코로솔산 20%)</td><td>STAR HI</td><td>인도</td><td>(코로솔산으로) 1.3mg</td><td>(코로솔산으로) 1.3mg</td><td>(코로솔산으로) 1.3mg</td></tr>
     </tbody>
   </table></div>
-
   <!-- 12 보스웰리아 -->
   <div class="prod" id="p12"><span class="num">12</span><h3>알고케어 뉴트리션 보스웰리아</h3></div>
   <span class="tag">건강기능식품 _ [개별인정형_2022-17호 보스웰리아추출물(SERRATRIN)] 제품</span>
@@ -1007,7 +967,6 @@
       <tr><td>주원료</td><td>보스웰리아추출물</td><td>보스웰리아추출물분말 (SERRATRIN, AKBK와 KBA의 합 82mg/g)</td><td>LAILA NUTRACEUTICALS</td><td>인도</td><td>50.00 mg</td><td>400mg</td><td>400mg</td></tr>
     </tbody>
   </table></div>
-
   <!-- 13 녹차카테킨 -->
   <div class="prod" id="p13"><span class="num">13</span><h3>알고케어 뉴트리션 녹차카테킨</h3></div>
   <span class="tag">건강기능식품 _ [고시형] 제품</span>
@@ -1032,7 +991,6 @@
       <tr><td>주원료</td><td>카테킨</td><td>녹차추출물분말 (카테킨 70%, EGCG 45-55 %)</td><td>UNIAREA</td><td>미국</td><td>(카테킨으로)42.86 mg</td><td>(카테킨으로)300 mg</td><td>(카테킨으로)300 mg</td></tr>
     </tbody>
   </table></div>
-
   <!-- 14 멜라토닌 -->
   <div class="prod" id="p14"><span class="num">14</span><h3>알고케어 뉴트리션 멜라토닌</h3></div>
   <span class="tag">일반식품 _ [과.채가공품] 제품</span>
@@ -1058,8 +1016,7 @@
       <tr><td></td><td>피스타치오분말(멜라토닌 3%)</td><td>Botanic Healthcare Pvt. Ltd.</td><td>인도melostacio™</td><td>0.67 mg</td><td>멜라토닌 2 mg/일 권장</td></tr>
     </tbody>
   </table></div>
-
 </div>
-
 </body>
 </html>
+ 
